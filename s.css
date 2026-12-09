@@ -24,7 +24,7 @@ ol { padding-left:22px; font-size:17px; } ol li { margin:6px 0; }
 .frame { position:relative; width:100%; max-width:420px; aspect-ratio:9/16; border:4px solid var(--ink); border-radius:18px; background:#000; overflow:hidden; }
 .frame iframe { width:100%; height:100%; border:0; display:block; }
 .poster { width:100%; height:100%; border:0; padding:0; cursor:pointer; background:#1d2433 center/cover no-repeat; position:relative; display:block; }
-.poster .play { position:absolute; left:50%; top:62%; transform:translate(-50%,-50%); width:88px; height:88px; border-radius:50%; background:rgba(47,143,134,.95); color:#fff; font-size:38px; line-height:88px; text-align:center; box-shadow:0 6px 20px rgba(0,0,0,.35); }
+.poster .play { position:absolute; left:50%; top:74%; transform:translate(-50%,-50%); width:88px; height:88px; border-radius:50%; background:rgba(47,143,134,.95); color:#fff; font-size:38px; line-height:88px; text-align:center; box-shadow:0 6px 20px rgba(0,0,0,.35); }
 .poster .hint, .again { position:absolute; left:0; right:0; bottom:0; padding:12px 10px; background:rgba(20,24,34,.85); color:#fff; font-weight:600; font-size:16px; text-align:center; }
 .again { pointer-events:none; transition:opacity .6s; }
 footer { margin-top:44px; font-size:14px; color:var(--soft); }
