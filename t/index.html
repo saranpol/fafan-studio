@@ -66,7 +66,7 @@
   ['b1', 'b2'].forEach((b) => $(b).addEventListener('click', () => hit('pay')));
   if (v) {   // our own full-size poster first; Drive's player needs its own second tap
     const lbl = th ? 'กดดูตัวอย่าง 10 วินาที (มีเสียง)' : 'Tap to play the 10-second sample (with sound)';
-    box.innerHTML = '<button type="button" class="poster" aria-label="' + lbl + '" style="background-image:url(https://drive.google.com/thumbnail?id=' + v + '&sz=w720)"><span class="play">▶</span><span class="hint">' + lbl + '</span></button>';
+    box.innerHTML = '<button type="button" class="poster" aria-label="' + lbl + '" style="background-image:url(' + (X.p || 'https://drive.google.com/thumbnail?id=' + v + '&sz=w720') + ')"><span class="play">▶</span><span class="hint">' + lbl + '</span></button>';
     box.querySelector('button').addEventListener('click', () => { hit('play'); box.innerHTML = '<iframe src="https://drive.google.com/file/d/' + v + '/preview" allow="autoplay" allowfullscreen></iframe><div class="again">' + (th ? 'แตะ ▶ กลางจออีกครั้งเพื่อเล่น' : 'Tap ▶ once more to play') + '</div>'; const g = box.querySelector('.again'); setTimeout(() => { g.style.opacity = 0; }, 7000); });
   } else box.innerHTML = '<div style="color:#fff;padding:20px">' + (th ? 'ไม่พบตัวอย่าง ลองเปิดลิงก์จากอีเมลอีกครั้ง' : 'Sample not found. Please open the link from the email again.') + '</div>';
 </script>

@@ -38,7 +38,7 @@
   <p class="note" id="fine">Made with AI tools for drawing, voice and music; a person writes the script and checks every frame. The voice is synthetic, characters are cartoons. Payment by Stripe (charge shows as FAFAN). <a href="/">More samples and the order form</a>.</p>
   <footer id="foot">fa.fan studio · Saran Pol · just reply to the email<br>This page counts only opens and plays, without cookies or personal data.</footer>
 </div>
-<script>window.XT = {"v": "1xz5mVmrt-bEsLnO7A47GQLYUEKe99P73", "n": "SKOOTAR", "l": "th"};</script>
+<script>window.XT = {"v": "1Sr5KQrJt-SIEatPZIji0UJ2EsW3A3LyV", "n": "SKOOTAR", "l": "th", "p": "poster.jpg"};</script>
 <script>
   const q = new URLSearchParams(location.search), X = window.XT || {};
   const v = (X.v || q.get('v') || '').replace(/[^A-Za-z0-9_-]/g, '');
@@ -67,7 +67,7 @@
   ['b1', 'b2'].forEach((b) => $(b).addEventListener('click', () => hit('pay')));
   if (v) {   // our own full-size poster first; Drive's player needs its own second tap
     const lbl = th ? 'กดดูตัวอย่าง 10 วินาที (มีเสียง)' : 'Tap to play the 10-second sample (with sound)';
-    box.innerHTML = '<button type="button" class="poster" aria-label="' + lbl + '" style="background-image:url(https://drive.google.com/thumbnail?id=' + v + '&sz=w720)"><span class="play">▶</span><span class="hint">' + lbl + '</span></button>';
+    box.innerHTML = '<button type="button" class="poster" aria-label="' + lbl + '" style="background-image:url(' + (X.p || 'https://drive.google.com/thumbnail?id=' + v + '&sz=w720') + ')"><span class="play">▶</span><span class="hint">' + lbl + '</span></button>';
     box.querySelector('button').addEventListener('click', () => { hit('play'); box.innerHTML = '<iframe src="https://drive.google.com/file/d/' + v + '/preview" allow="autoplay" allowfullscreen></iframe><div class="again">' + (th ? 'แตะ ▶ กลางจออีกครั้งเพื่อเล่น' : 'Tap ▶ once more to play') + '</div>'; const g = box.querySelector('.again'); setTimeout(() => { g.style.opacity = 0; }, 7000); });
   } else box.innerHTML = '<div style="color:#fff;padding:20px">' + (th ? 'ไม่พบตัวอย่าง ลองเปิดลิงก์จากอีเมลอีกครั้ง' : 'Sample not found. Please open the link from the email again.') + '</div>';
 </script>
